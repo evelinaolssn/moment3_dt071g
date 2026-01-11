@@ -1,0 +1,14 @@
+/Users/evelinaolsson/moment3_dt071g/bin/Debug/net10.0/moment3_dt071g
+/Users/evelinaolsson/moment3_dt071g/bin/Debug/net10.0/moment3_dt071g.deps.json
+/Users/evelinaolsson/moment3_dt071g/bin/Debug/net10.0/moment3_dt071g.runtimeconfig.json
+/Users/evelinaolsson/moment3_dt071g/bin/Debug/net10.0/moment3_dt071g.dll
+/Users/evelinaolsson/moment3_dt071g/bin/Debug/net10.0/moment3_dt071g.pdb
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.GeneratedMSBuildEditorConfig.editorconfig
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.AssemblyInfoInputs.cache
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.AssemblyInfo.cs
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.csproj.CoreCompileInputs.cache
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.dll
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/refint/moment3_dt071g.dll
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.pdb
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/moment3_dt071g.genruntimeconfig.cache
+/Users/evelinaolsson/moment3_dt071g/obj/Debug/net10.0/ref/moment3_dt071g.dll
